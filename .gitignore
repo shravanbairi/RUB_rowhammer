@@ -1,0 +1,5 @@
+VGG7/data/
+__pycache__/
+.venv/
+venv/
+BNN-QNN-ErrorEvaluation/
